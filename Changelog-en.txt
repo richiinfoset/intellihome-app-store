@@ -3,6 +3,15 @@ IamHome Agent: version history
 What each version brought, newest first. Requires umbrelOS 2.0 or newer.
 (Generated from CHANGELOG.md with node tools/changelog-txt.mjs.)
 
+2.3.3 (21 Nov 2026)
+-------------------
+- Knowledgebase: Node-RED can't install a node because of "EBADENGINE": a new
+  guide (When something doesn't work, plus an Intellihome wiki article) for
+  when installing a node through Manage palette fails because a dependency
+  needs a newer Node.js than the Node-RED app has (e.g. the Shelly node). The
+  fix uses overrides in package.json, verified on Umbrel. The agent finds the
+  guide on its own.
+
 2.3.2 (21 Nov 2026)
 -------------------
 - Web search with confirmation after reading data: if the agent has already
