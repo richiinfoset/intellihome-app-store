@@ -3,6 +3,14 @@ IamHome Agent: historie verzí
 Co přinesla každá verze, od nejnovější. Vyžaduje umbrelOS 2.0 nebo novější.
 (Vygenerováno z CHANGELOG.md příkazem node tools/changelog-txt.mjs.)
 
+2.3.4 (1. 12. 2026)
+-------------------
+- Zapomenuté heslo: kód obnovy už nezneplatní pár špatných pokusů z cizího
+  zařízení (dřív stačilo 5 a obnova se pak dala na hodinu zablokovat). Hádání
+  dál blokuje hodinová pauza po 10 špatných kódech.
+- Potvrzení akce agenta jde odeslat jen ze zařízení, na kterém dotaz běží.
+- Bezpečnostní aktualizace závislosti cross-spawn.
+
 2.3.3 (21. 11. 2026)
 --------------------
 - Znalosti: Node-RED nejde nainstalovat node kvůli „EBADENGINE“: nový postup
