@@ -3,6 +3,21 @@ IamHome Agent: historie verzí
 Co přinesla každá verze, od nejnovější. Vyžaduje umbrelOS 2.0 nebo novější.
 (Vygenerováno z CHANGELOG.md příkazem node tools/changelog-txt.mjs.)
 
+2.3.5 (7. 12. 2026)
+-------------------
+- „Vím o tom“ platí i po přelomu měsíce: chyby Node-RED (a dalších appek s
+  datem „7 Dec …“ v logu) označené jako známé se od 1. dne dalšího měsíce zase
+  počítaly do ranního reportu. Teď se měsíc do skupiny chyby nepočítá,
+  stávající označení začnou platit samy. Zmizí i falešná „Nová chyba“ prvního
+  dne v měsíci.
+- Strážce špiček u známých chyb: obvyklý počet se počítá jen ze dnů, kdy se
+  chyba vyskytla. Dřív stačilo, aby zařízení pár dní hlásilo jinou chybu, a
+  každý návrat byl „10× víc než obvykle“. Víc známých hlášek ze stejné appky
+  je v reportu jako jeden nález.
+- Současný výpadek služeb: výpadky při restartu serveru se připíšou restartu a
+  jeden výpadek se v ranním reportu ukáže jen jednou (dřív 14 dní po sobě jako
+  kritický).
+
 2.3.4 (1. 12. 2026)
 -------------------
 - Zapomenuté heslo: kód obnovy už nezneplatní pár špatných pokusů z cizího
