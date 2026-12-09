@@ -3,6 +3,19 @@ IamHome Agent: version history
 What each version brought, newest first. Requires umbrelOS 2.0 or newer.
 (Generated from CHANGELOG.md with node tools/changelog-txt.mjs.)
 
+2.3.7 (9 Dec 2026)
+------------------
+- Tasks: Pause button and status light: under every task next to Edit and
+  Delete. A paused task stays saved but does not run, and the button changes
+  to Resume (resuming needs the password for irreversible actions as before).
+  The switch on the left is replaced by a coloured dot: green = running, red =
+  paused.
+- Wording: the e-mail mode of an AI task is translated, the help lists all
+  backup password rules (12 characters and 3 of 4 kinds), the backup folder is
+  checked every 15 minutes (not 6 hours), the cost of a typical Haiku
+  question, the list of verified OpenAI models in Settings, a token hint
+  openssl rand -base64 30.
+
 2.3.6 (9 Dec 2026)
 ------------------
 - Knowledgebase: Node-RED password: a new step-by-step guide with commands to

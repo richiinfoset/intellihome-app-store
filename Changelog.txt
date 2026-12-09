@@ -3,6 +3,19 @@ IamHome Agent: historie verzí
 Co přinesla každá verze, od nejnovější. Vyžaduje umbrelOS 2.0 nebo novější.
 (Vygenerováno z CHANGELOG.md příkazem node tools/changelog-txt.mjs.)
 
+2.3.7 (9. 12. 2026)
+-------------------
+- Úlohy: tlačítko Pozastavit a semafor: pod každou úlohou vedle Upravit a
+  Smazat. Pozastavená úloha zůstane uložená, ale neběží a tlačítko se změní na
+  Spustit (spuštění chce heslo k nevratným akcím jako dřív). Vypínač vlevo
+  nahradila barevná tečka: zelená = běží, červená = pozastavená.
+- Pravopis a texty: režim mailu u úlohy s AI česky („mail po každém běhu“
+  místo „mail always“), heslo zálohy v nápovědě se všemi pravidly (12 znaků a
+  3 ze 4 druhů), kontrola složky se zálohami každých 15 minut (ne 6 hodin),
+  cena běžného dotazu s Haiku, seznam ověřených modelů OpenAI v Nastavení,
+  texty bez rodu („ses přihlásil“, „Když jsi to nebyl ty“), návrh hesla
+  openssl rand -base64 30.
+
 2.3.6 (9. 12. 2026)
 -------------------
 - Znalosti: heslo do Node-RED: nový postup krok za krokem s příkazy, jak
