@@ -3,6 +3,11 @@ IamHome Agent: version history
 What each version brought, newest first. Requires umbrelOS 2.0 or newer.
 (Generated from CHANGELOG.md with node tools/changelog-txt.mjs.)
 
+2.3.6 (9 Dec 2026)
+------------------
+- Knowledgebase: Node-RED password: a new step-by-step guide with commands to
+  turn on the Node-RED login (adminAuth) and change a forgotten password.
+
 2.3.5 (7 Dec 2026)
 ------------------
 - "I know" keeps working after the turn of the month: Node-RED errors (and
