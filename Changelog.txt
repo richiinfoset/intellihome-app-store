@@ -3,6 +3,14 @@ IamHome Agent: historie verzí
 Co přinesla každá verze, od nejnovější. Vyžaduje umbrelOS 2.0 nebo novější.
 (Vygenerováno z CHANGELOG.md příkazem node tools/changelog-txt.mjs.)
 
+2.3.8 (10. 12. 2026)
+--------------------
+- Automatické odhlášení po nečinnosti v Nastavení: v oddílu Ostatní si
+  nastavíš, za kolik minut bez aktivity se stránka sama odhlásí, 5 až 60
+  (výchozí 10). Kratší je bezpečnější na sdíleném počítači nebo telefonu,
+  delší pohodlnější na vlastním počítači. Změna chce heslo k nevratným akcím a
+  přijde o ní mail 🔐.
+
 2.3.7 (9. 12. 2026)
 -------------------
 - Úlohy: tlačítko Pozastavit a semafor: pod každou úlohou vedle Upravit a
