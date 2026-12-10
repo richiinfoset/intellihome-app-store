@@ -3,6 +3,14 @@ IamHome Agent: version history
 What each version brought, newest first. Requires umbrelOS 2.0 or newer.
 (Generated from CHANGELOG.md with node tools/changelog-txt.mjs.)
 
+2.3.9 (10 Dec 2026)
+-------------------
+- Fix: buttons at the bottom of Settings did nothing: Download backup (since
+  2.1.9), Manual .env download and Log out all devices did not react to
+  clicks. The click was bound to a neighbouring button ("generate", ⓘ) by
+  mistake. All three work now and "generate" only fills in the backup
+  password.
+
 2.3.8 (10 Dec 2026)
 -------------------
 - Automatic logout after inactivity in Settings: in the Other section you set

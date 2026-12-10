@@ -3,6 +3,13 @@ IamHome Agent: historie verzí
 Co přinesla každá verze, od nejnovější. Vyžaduje umbrelOS 2.0 nebo novější.
 (Vygenerováno z CHANGELOG.md příkazem node tools/changelog-txt.mjs.)
 
+2.3.9 (10. 12. 2026)
+--------------------
+- Oprava: tlačítka dole v Nastavení nereagovala: Stáhnout zálohu (od 2.1.9),
+  Ruční stažení .env a Odhlásit všechna zařízení po kliknutí nic neudělala.
+  Kliknutí se omylem navázalo na vedlejší tlačítko („vygenerovat“, ⓘ). Teď
+  fungují všechna tři a „vygenerovat“ jen vyplní heslo zálohy.
+
 2.3.8 (10. 12. 2026)
 --------------------
 - Automatické odhlášení po nečinnosti v Nastavení: v oddílu Ostatní si
