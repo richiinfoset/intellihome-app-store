@@ -3,6 +3,15 @@ IamHome Agent: version history
 What each version brought, newest first. Requires umbrelOS 2.0 or newer.
 (Generated from CHANGELOG.md with node tools/changelog-txt.mjs.)
 
+2.4.0 (10 Dec 2026)
+-------------------
+- Real app versions: Umbrel reports the store package version of an app, but
+  the program inside can differ (e.g. the Node-RED 5.0.4 package with a 4.x
+  image, or a manually edited docker-compose.yml). Overview → Apps and the app
+  tab now show the version of the image that is actually running and, when it
+  differs, the package version in brackets. The chat agent knows it too and
+  gives both versions.
+
 2.3.9 (10 Dec 2026)
 -------------------
 - Fix: buttons at the bottom of Settings did nothing: Download backup (since
