@@ -3,6 +3,45 @@ IamHome Agent: version history
 What each version brought, newest first. Requires umbrelOS 2.0 or newer.
 (Generated from CHANGELOG.md with node tools/changelog-txt.mjs.)
 
+2.5.0 (12 Dec 2026)
+-------------------
+- Smart home map for the agent: the app builds a map of Node-RED flows (tabs,
+  nodes in flow order, triggers, function node code) and Home Assistant
+  automations, scripts and scenes by itself. The agent searches it instead of
+  reading the whole configuration every time (on a larger installation it did
+  not fit into a tool result anyway). It knows what each tab does, where each
+  entity is used and which Home Assistant server a new flow should use. The
+  map refreshes only when something changes (Node-RED every 15 minutes, Home
+  Assistant when automations change and fully every 6 hours) and records
+  configuration changes: the Node-RED and Home Assistant cards in the Overview
+  show them, with a Refresh map button. Passwords, tokens and keys (even
+  written in comments and code) are hidden before saving. Turned on in
+  Settings → Apps, licence only.
+- Diagnostics from the map: log errors show which Node-RED tab or automation
+  they come from (Overview → Logs, Node-RED and Home Assistant cards). For a
+  Home Assistant device that isn't working you see which flows and automations
+  use it, and Home and the morning report say what won't work because of it.
+  The agent gets the same links with logs and opens the right tab straight
+  away.
+- Safer Node-RED flow building: before the agent saves a new or edited flow,
+  IamHome checks it against your Node-RED: unknown node type (after deploy it
+  would stop all flows), missing or non-existent Home Assistant server and
+  other config nodes, id collisions, wires leading outside the tab, errors in
+  function node code. The agent fixes errors itself before asking you
+  anything. The confirmation card shows a summary (what is added, changed or
+  removed, what gets enabled) and warnings (a second server, the same device
+  controlled twice, nodes without input, deleting most of a tab). A new tab is
+  saved disabled and enabled only when you say so. The agent never replaces
+  all flows at once.
+- Homebridge in the map: the agent also knows Homebridge plugins with versions
+  (including disabled ones), platforms and child bridges, and HomeKit
+  accessories with their services (light, blinds, thermostat…). The app reads
+  them from the Homebridge files over Umbrel MCP only when the configuration
+  changes and hides plugin credentials, the HomeKit PIN and e-mails. A
+  [Platform] message in the Homebridge log is linked to its plugin and
+  accessories. Overview → Homebridge shows what the agent knows and the
+  changes (new plugin, updates, added accessories).
+
 2.4.0 (10 Dec 2026)
 -------------------
 - Real app versions: Umbrel reports the store package version of an app, but

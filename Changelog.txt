@@ -3,6 +3,43 @@ IamHome Agent: historie verzí
 Co přinesla každá verze, od nejnovější. Vyžaduje umbrelOS 2.0 nebo novější.
 (Vygenerováno z CHANGELOG.md příkazem node tools/changelog-txt.mjs.)
 
+2.5.0 (12. 12. 2026)
+--------------------
+- Mapa chytré domácnosti pro agenta: appka si sama sestaví mapu flow Node-RED
+  (záložky, nody v pořadí toku, spouštěče, kód function nodů) a automatizací,
+  skriptů a scén Home Assistantu. Agent v ní hledá místo toho, aby pokaždé
+  četl celou konfiguraci (u větší instalace se do odpovědi nástroje stejně
+  nevešla). Ví, co která záložka dělá, kde se která entita používá a na jaký
+  server Home Assistantu má napojit nové flow. Mapa se obnovuje sama, jen když
+  se něco změní (Node-RED každých 15 minut, Home Assistant při změně
+  automatizací a celý každých 6 hodin), a změny konfigurace zapisuje: v
+  Přehledu na kartě Node-RED a Home Assistant je vidíš i s tlačítkem Obnovit
+  mapu. Hesla, tokeny a klíče (i napsané v komentářích a kódu) se před
+  uložením skryjí. Zapíná se v Nastavení → Aplikace, jen s licencí.
+- Diagnostika podle mapy: chyby v logu ukazují, ve které záložce Node-RED nebo
+  automatizaci vznikají (Přehled → Logy, karta Node-RED a Home Assistant). U
+  nefunkčního zařízení v Home Assistantu vidíš, která flow a automatizace ho
+  používají, a Domov i ranní report řeknou, co kvůli němu nebude fungovat.
+  Agent dostává k logům stejné odkazy a u chyby rovnou otevře správnou
+  záložku.
+- Bezpečnější stavba flow v Node-RED: než agent nové nebo upravené flow uloží,
+  IamHome ho zkontroluje proti tvému Node-RED: neznámý typ nodu (po nasazení
+  by zastavil všechna flow), chybějící nebo neexistující server Home
+  Assistantu a jiné konfigurační nody, kolize id, dráty vedoucí mimo záložku,
+  chyba v kódu function nodu. Chyby agent opraví sám, ještě než se tě na
+  cokoli zeptá. Karta potvrzení ukáže shrnutí (co přibude, změní se nebo
+  zmizí, co se zapne) a varování (nový druhý server, stejné zařízení ovládané
+  dvakrát, nody bez vstupu, mazání většiny záložky). Nová záložka se uloží
+  vypnutá a zapne se až na tvůj pokyn. Přepsání všech flow najednou agent
+  nepoužije.
+- Homebridge v mapě: agent zná i pluginy Homebridge s verzemi (i vypnuté),
+  platformy a child bridge a doplňky v HomeKitu se službami (světlo, žaluzie,
+  termostat…). Appka je čte ze souborů Homebridge přes Umbrel MCP jen při
+  změně konfigurace, přihlašovací údaje pluginů, PIN HomeKitu a e-maily
+  skryje. Hláška [Platforma] v logu Homebridge se přiřadí k pluginu a
+  doplňkům. Přehled → Homebridge ukazuje, co agent zná, a změny (nový plugin,
+  aktualizace, přidané doplňky).
+
 2.4.0 (10. 12. 2026)
 --------------------
 - Skutečná verze aplikací: Umbrel u aplikace hlásí verzi balíčku z obchodu,
