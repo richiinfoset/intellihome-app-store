@@ -3,6 +3,14 @@ IamHome Agent: historie verzí
 Co přinesla každá verze, od nejnovější. Vyžaduje umbrelOS 2.0 nebo novější.
 (Vygenerováno z CHANGELOG.md příkazem node tools/changelog-txt.mjs.)
 
+2.5.2 (12. 12. 2026)
+--------------------
+- UniFi: speedtest každé linky zvlášť: UniFi si pamatuje jen poslední
+  speedtest brány na kterékoli lince, takže test záložní linky přepsal měření
+  hlavní linky a agent pak rychlost hlavního internetu nenašel. Appka si teď
+  pamatuje poslední měření každé linky zvlášť. Karta UniFi, rychlá odpověď o
+  internetu i agent ukážou hlavní i záložní linku.
+
 2.5.1 (12. 12. 2026)
 --------------------
 - Dostupné nástroje: v chatu vlevo od pole dotazu je tlačítko Dostupné
