@@ -3,6 +3,18 @@ IamHome Agent: historie verzí
 Co přinesla každá verze, od nejnovější. Vyžaduje umbrelOS 2.0 nebo novější.
 (Vygenerováno z CHANGELOG.md příkazem node tools/changelog-txt.mjs.)
 
+2.5.4 (12. 12. 2026)
+--------------------
+- HTTPS v appce, opravy: žlutý pruh o nešifrovaném spojení se ukazuje jen na
+  přihlášení a v průvodci (po přihlášení zakrýval horní lištu). Odkaz Otevřít
+  přes HTTPS vede jen na adresu, pro kterou platí certifikát: když stránku
+  otevřeš přes IP, která v certifikátu není, vede na umbrel.local a poradí,
+  kam IP doplnit (Nastavení → API historie a HTTPS → Další adresy do
+  certifikátu). HTTPS adresa se nabízí, jen když port 8768 opravdu běží.
+- Oprava textu 2.5.3: port 8768 musí být na serveru volný, jinak se appka
+  nespustí (nejde jen o HTTPS). Adresy do certifikátu jsou v Nastavení → API
+  historie a HTTPS, ne v oddílu Server.
+
 2.5.3 (12. 12. 2026)
 --------------------
 - Web UI v appce i přes HTTPS: appka má kromě adresy přes Umbrel (HTTP, port

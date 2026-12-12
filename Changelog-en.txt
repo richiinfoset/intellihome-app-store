@@ -3,6 +3,19 @@ IamHome Agent: version history
 What each version brought, newest first. Requires umbrelOS 2.0 or newer.
 (Generated from CHANGELOG.md with node tools/changelog-txt.mjs.)
 
+2.5.4 (12 Dec 2026)
+-------------------
+- HTTPS in the app, fixes: the yellow unencrypted-connection bar appears only
+  on the login page and in the wizard (after login it covered the top bar).
+  The Open over HTTPS link only leads to an address the certificate is valid
+  for: when you open the page by an IP that is not in the certificate, it
+  leads to umbrel.local and tells you where to add the IP (Settings → History
+  API and HTTPS → Extra certificate addresses). The HTTPS address is only
+  offered when port 8768 is actually running.
+- Correction to 2.5.3: port 8768 must be free on the server, otherwise the app
+  does not start (not just HTTPS). Certificate addresses are in Settings →
+  History API and HTTPS, not in the Server section.
+
 2.5.3 (12 Dec 2026)
 -------------------
 - Web UI over HTTPS in the app: besides the address through Umbrel (HTTP, port
