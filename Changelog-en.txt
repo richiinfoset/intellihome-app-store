@@ -3,6 +3,18 @@ IamHome Agent: version history
 What each version brought, newest first. Requires umbrelOS 2.0 or newer.
 (Generated from CHANGELOG.md with node tools/changelog-txt.mjs.)
 
+2.5.3 (12 Dec 2026)
+-------------------
+- Web UI over HTTPS in the app: besides the address through Umbrel (HTTP, port
+  8767), the app now has an HTTPS port 8768, e.g. https://umbrel.local:8768,
+  so the password, tokens and chat content do not travel over the network in
+  clear text. It uses the same CA as the API (HTTPS certificate link bottom
+  left, install the certificate once). Opening it by a LAN IP works only when
+  the IP is listed in Settings → Server → Extra certificate addresses. The
+  login page and the wizard show a warning with a link to the HTTPS address
+  when opened over plain HTTP. Port 8768 must be free on the server, otherwise
+  HTTPS does not run and the app keeps working over HTTP.
+
 2.5.2 (12 Dec 2026)
 -------------------
 - UniFi: a speed test for each line: UniFi keeps only the last speed test of

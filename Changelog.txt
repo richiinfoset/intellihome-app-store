@@ -3,6 +3,17 @@ IamHome Agent: historie verzí
 Co přinesla každá verze, od nejnovější. Vyžaduje umbrelOS 2.0 nebo novější.
 (Vygenerováno z CHANGELOG.md příkazem node tools/changelog-txt.mjs.)
 
+2.5.3 (12. 12. 2026)
+--------------------
+- Web UI v appce i přes HTTPS: appka má kromě adresy přes Umbrel (HTTP, port
+  8767) nový HTTPS port 8768, např. https://umbrel.local:8768. Heslo, tokeny a
+  obsah chatu tak po síti nejdou čitelně. Používá stejnou CA jako API (odkaz
+  Certifikát pro HTTPS vlevo dole, certifikát stačí jednou nainstalovat).
+  Adresa přes IP v LAN funguje, jen když je IP v Nastavení → Server → Další
+  adresy do certifikátu. Přihlášení a průvodce po čistém HTTP ukážou varování
+  s odkazem na HTTPS adresu. Port 8768 musí být na serveru volný, jinak HTTPS
+  neběží a appka dál funguje přes HTTP.
+
 2.5.2 (12. 12. 2026)
 --------------------
 - UniFi: speedtest každé linky zvlášť: UniFi si pamatuje jen poslední
