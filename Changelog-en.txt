@@ -3,6 +3,15 @@ IamHome Agent: version history
 What each version brought, newest first. Requires umbrelOS 2.0 or newer.
 (Generated from CHANGELOG.md with node tools/changelog-txt.mjs.)
 
+2.5.1 (12 Dec 2026)
+-------------------
+- Available tools: the chat has an Available tools button left of the question
+  field (a wrench icon on a phone). It opens an overview of what the agent can
+  do: its tools, where they get data, when it asks for confirmation and
+  example questions, without closing the conversation. The same article is in
+  the Knowledgebase in a new IamHome Agent section and in Help (Chat agent).
+  The agent links to it when asked "what can you do?".
+
 2.5.0 (12 Dec 2026)
 -------------------
 - Smart home map for the agent: the app builds a map of Node-RED flows (tabs,

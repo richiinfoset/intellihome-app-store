@@ -3,6 +3,15 @@ IamHome Agent: historie verzí
 Co přinesla každá verze, od nejnovější. Vyžaduje umbrelOS 2.0 nebo novější.
 (Vygenerováno z CHANGELOG.md příkazem node tools/changelog-txt.mjs.)
 
+2.5.1 (12. 12. 2026)
+--------------------
+- Dostupné nástroje: v chatu vlevo od pole dotazu je tlačítko Dostupné
+  nástroje (na telefonu ikona klíče). Otevře přehled, co agent umí: nástroje,
+  odkud berou data, kdy se ptá na potvrzení a příklady dotazů, aniž by se
+  zavřela konverzace. Stejný článek je ve Znalostech v novém oddílu IamHome
+  Agent a v Nápovědě (Agent v chatu). Na otázku „co umíš?“ na něj odkáže i
+  agent.
+
 2.5.0 (12. 12. 2026)
 --------------------
 - Mapa chytré domácnosti pro agenta: appka si sama sestaví mapu flow Node-RED
