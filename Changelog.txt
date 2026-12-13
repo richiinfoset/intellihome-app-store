@@ -3,6 +3,12 @@ IamHome Agent: historie verzí
 Co přinesla každá verze, od nejnovější. Vyžaduje umbrelOS 2.0 nebo novější.
 (Vygenerováno z CHANGELOG.md příkazem node tools/changelog-txt.mjs.)
 
+2.5.8 (13. 12. 2026)
+--------------------
+- UniFi, speedtest v tabulce Internet: karta UniFi ukazuje u každé linky ve
+  vlastním sloupci poslední změřené stahování a odesílání, čas měření a ping.
+  Na telefonu jsou rychlosti pod tabulkou.
+
 2.5.7 (13. 12. 2026)
 --------------------
 - Automatický přechod na HTTPS v Umbrel appce: když máš v zařízení
