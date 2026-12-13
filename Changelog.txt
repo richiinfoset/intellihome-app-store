@@ -3,6 +3,26 @@ IamHome Agent: historie verzí
 Co přinesla každá verze, od nejnovější. Vyžaduje umbrelOS 2.0 nebo novější.
 (Vygenerováno z CHANGELOG.md příkazem node tools/changelog-txt.mjs.)
 
+2.5.5 (13. 12. 2026)
+--------------------
+- Znalosti: Health API pro jiné aplikace: nový článek, jak data z IamHome
+  (teplota, místo na disku, výpadky, chyby, předpovědi, UniFi) číst z
+  Node-RED, Home Assistantu, Grafany nebo vlastního skriptu. Má příklady ke
+  zkopírování, seznam dat, zásady bezpečnosti a řešení chyb.
+- Šifrování bez tichých výjimek: když se HTTPS nepodaří zapnout, API na portu
+  8765 už zvenku neodpovídá a při ruční instalaci se nejde přihlásit (dřív
+  obojí běželo dál nešifrovaně, jen přišel mail). Heslo k poště se na jiném
+  portu než 465 pošle jen po zapnutí šifrování (STARTTLS), výjimku má poštovní
+  server v domácí síti. Na veřejnou adresu (AI model, Home Assistant,
+  Node-RED…) jde nově nastavit jen https://, aby klíč nešel internetem
+  čitelně.
+- Certifikát pro novější programy: certifikát serveru nově přijme i Python
+  3.13 a novější. Obnoví se sám, do zařízení nic znovu neinstaluješ.
+- Soubory s daty (historie, logy, poznámky, konverzace) smí na serveru číst
+  jen appka a její vlastník.
+- Oprava nápovědy: adresa appky přes Umbrel (port 8767) je v domácí síti
+  nešifrovaná, šifrovaná je https://umbrel.local:8768.
+
 2.5.4 (12. 12. 2026)
 --------------------
 - HTTPS v appce, opravy: žlutý pruh o nešifrovaném spojení se ukazuje jen na

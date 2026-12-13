@@ -3,6 +3,27 @@ IamHome Agent: version history
 What each version brought, newest first. Requires umbrelOS 2.0 or newer.
 (Generated from CHANGELOG.md with node tools/changelog-txt.mjs.)
 
+2.5.5 (13 Dec 2026)
+-------------------
+- Knowledgebase: Health API for other apps: a new article on reading IamHome
+  data (temperature, disk space, outages, errors, forecasts, UniFi) from
+  Node-RED, Home Assistant, Grafana or your own script, with examples to copy,
+  a list of data, security rules and troubleshooting.
+- Encryption without silent exceptions: when HTTPS cannot be enabled, the API
+  on port 8765 no longer answers from outside and a manual installation does
+  not allow login (before, both kept running unencrypted and only an e-mail
+  was sent). On a port other than 465 the mail password is sent only after
+  encryption (STARTTLS) is on, except for a mail server on the home network. A
+  public address (AI model, Home Assistant, Node-RED…) can now only be set
+  with https://, so the key never travels the internet in clear text.
+- Certificate for newer programs: the server certificate is now also accepted
+  by Python 3.13 and newer. It renews itself, nothing needs reinstalling on
+  your devices.
+- Data files (history, logs, notes, conversations) can be read on the server
+  only by the app and its owner.
+- Help corrected: the app address through Umbrel (port 8767) is not encrypted
+  on the home network, the encrypted one is https://umbrel.local:8768.
+
 2.5.4 (12 Dec 2026)
 -------------------
 - HTTPS in the app, fixes: the yellow unencrypted-connection bar appears only
