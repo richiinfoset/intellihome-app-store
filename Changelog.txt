@@ -3,6 +3,20 @@ IamHome Agent: historie verzí
 Co přinesla každá verze, od nejnovější. Vyžaduje umbrelOS 2.0 nebo novější.
 (Vygenerováno z CHANGELOG.md příkazem node tools/changelog-txt.mjs.)
 
+2.5.6 (13. 12. 2026)
+--------------------
+- Přístupy pro aplikace k Health API: v Nastavení → API historie a HTTPS jde
+  vytvořit až 20 pojmenovaných tokenů, třeba zvlášť pro Grafanu, Node-RED a
+  skript. U každého vybereš práva po částech: stav serveru, aplikace, UniFi,
+  logy a ranní reporty jen číst, mapu domácnosti a poznámky agenta číst nebo i
+  zapisovat. Přístup může mít konec platnosti, vidíš jeho poslední použití a
+  zrušíš ho, aniž by to ovlivnilo ostatní.
+- Bezpečně: token se ukáže jen jednou a na serveru zůstane jen jeho otisk.
+  Vytvoření, změna i zrušení chtějí heslo k nevratným akcím a přijde o nich
+  mail. Dosavadní token funguje dál s plným přístupem. Nech ho jen agentovi v
+  terminálu, ostatním aplikacím vytvoř vlastní.
+- Znalosti: článek Health API doplněný o práva a nové hlášky.
+
 2.5.5 (13. 12. 2026)
 --------------------
 - Znalosti: Health API pro jiné aplikace: nový článek, jak data z IamHome
