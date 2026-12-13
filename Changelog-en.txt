@@ -3,6 +3,17 @@ IamHome Agent: version history
 What each version brought, newest first. Requires umbrelOS 2.0 or newer.
 (Generated from CHANGELOG.md with node tools/changelog-txt.mjs.)
 
+2.5.7 (13 Dec 2026)
+-------------------
+- Automatic switch to HTTPS in the Umbrel app: when the app certificate is
+  installed on your device, the login page at the address through Umbrel (port
+  8767) switches to the encrypted one (port 8768) by itself, before you enter
+  the password. It also works when you open the app with its icon in Umbrel.
+- Nobody gets locked out: without the certificate, or when port 8768 is not
+  reachable, you stay on the original address with the yellow notice as
+  before. The app on a phone home screen is not redirected, add it again from
+  the encrypted address.
+
 2.5.6 (13 Dec 2026)
 -------------------
 - App access to the Health API: in Settings → History API and HTTPS you can

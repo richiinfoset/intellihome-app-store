@@ -3,6 +3,16 @@ IamHome Agent: historie verzí
 Co přinesla každá verze, od nejnovější. Vyžaduje umbrelOS 2.0 nebo novější.
 (Vygenerováno z CHANGELOG.md příkazem node tools/changelog-txt.mjs.)
 
+2.5.7 (13. 12. 2026)
+--------------------
+- Automatický přechod na HTTPS v Umbrel appce: když máš v zařízení
+  nainstalovaný certifikát appky, přihlašovací stránka z adresy přes Umbrel
+  (port 8767) sama přejde na šifrovanou (port 8768), ještě než zadáš heslo.
+  Funguje i při otevření ikonou v Umbrelu.
+- Nikoho nezamkne: bez certifikátu nebo s nedostupným portem 8768 zůstaneš na
+  původní adrese se žlutým upozorněním jako dosud. Appka na ploše telefonu se
+  nepřesměruje, přidej ji znovu ze šifrované adresy.
+
 2.5.6 (13. 12. 2026)
 --------------------
 - Přístupy pro aplikace k Health API: v Nastavení → API historie a HTTPS jde
