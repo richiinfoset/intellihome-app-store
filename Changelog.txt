@@ -3,6 +3,17 @@ IamHome Agent: historie verzí
 Co přinesla každá verze, od nejnovější. Vyžaduje umbrelOS 2.0 nebo novější.
 (Vygenerováno z CHANGELOG.md příkazem node tools/changelog-txt.mjs.)
 
+2.5.9 (14. 12. 2026)
+--------------------
+- Nový vzhled: boční menu má ikony, skupiny jdou sbalit, Nastavení, Nápověda a
+  Odhlásit jsou v řadě ikon. „Aktualizováno“ a ⟳ se přesunuly do horní lišty,
+  část Přehled se jmenuje Stav serveru.
+- Stav serveru a Domov: dlaždice s ukazatelem a průběhem za 7 dní, aplikace
+  jako karty s barevným proužkem (klik otevře detail), podbarvená stavová
+  karta a mřížka „V pořádku“.
+- HTTPS certifikát: když mu prohlížeč nevěří nebo jedeš bez šifrování, je
+  vlevo dole zvýrazněný s odkazem na postup.
+
 2.5.8 (13. 12. 2026)
 --------------------
 - UniFi, speedtest v tabulce Internet: karta UniFi ukazuje u každé linky ve

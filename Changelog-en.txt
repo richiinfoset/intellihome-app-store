@@ -3,6 +3,17 @@ IamHome Agent: version history
 What each version brought, newest first. Requires umbrelOS 2.0 or newer.
 (Generated from CHANGELOG.md with node tools/changelog-txt.mjs.)
 
+2.5.9 (14 Dec 2026)
+-------------------
+- New look: the side menu has icons, its groups collapse, and Settings, Help
+  and Log out are a row of icons. “Updated” and ⟳ moved to the top bar, the
+  Overview section is now called Server status.
+- Server status and Home: tiles with a gauge and the 7-day course, apps as
+  cards with a colour stripe (a click opens the detail), a tinted status card
+  and an “All good” grid.
+- HTTPS certificate: when the browser does not trust it or you are not
+  encrypted, it is highlighted at the bottom left with a link to the steps.
+
 2.5.8 (13 Dec 2026)
 -------------------
 - UniFi, speedtest in the Internet table: the UniFi tab shows the last
