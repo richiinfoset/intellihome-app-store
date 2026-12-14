@@ -3,6 +3,16 @@ IamHome Agent: version history
 What each version brought, newest first. Requires umbrelOS 2.0 or newer.
 (Generated from CHANGELOG.md with node tools/changelog-txt.mjs.)
 
+2.6.1 (14 Dec 2026)
+-------------------
+- “I know” on Home items: hide an orange item that turned out to be harmless
+  for 30 days, 90 days or for good (with the irreversible-action password,
+  also through the agent). It is left out of the morning report too; it comes
+  back if it gets much worse or turns red.
+- Fewer false alarms from logs: the usual number of lines and errors is now
+  based only on days when the app was running. A jump in log volume without
+  more errors is just information.
+
 2.6.0 (14 Dec 2026)
 -------------------
 - HTTPS in the Umbrel app by IP address: the app adds the Umbrel's IP

@@ -3,6 +3,16 @@ IamHome Agent: historie verzí
 Co přinesla každá verze, od nejnovější. Vyžaduje umbrelOS 2.0 nebo novější.
 (Vygenerováno z CHANGELOG.md příkazem node tools/changelog-txt.mjs.)
 
+2.6.1 (14. 12. 2026)
+--------------------
+- „Vím o tom“ u položek Domova: oranžovou věc, která se po rozboru ukázala
+  jako neškodná, skryješ na 30 dní, 90 dní nebo trvale (s heslem k nevratným
+  akcím, i přes agenta). Nehlásí se ani v ranním reportu; když se řádově
+  zhorší nebo zčervená, vrátí se.
+- Méně falešných poplachů z logů: obvyklý počet řádků a chyb se počítá jen ze
+  dnů, kdy aplikace běžela. Samotný skok objemu logu bez nárůstu chyb je jen
+  informace.
+
 2.6.0 (14. 12. 2026)
 --------------------
 - HTTPS v Umbrel appce přes IP adresu: certifikát si appka sama doplní o IP
