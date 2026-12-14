@@ -3,6 +3,14 @@ IamHome Agent: historie verzí
 Co přinesla každá verze, od nejnovější. Vyžaduje umbrelOS 2.0 nebo novější.
 (Vygenerováno z CHANGELOG.md příkazem node tools/changelog-txt.mjs.)
 
+2.6.0 (14. 12. 2026)
+--------------------
+- HTTPS v Umbrel appce přes IP adresu: certifikát si appka sama doplní o IP
+  adresy Umbrelu, takže po instalaci certifikátu se stránka přepne na
+  šifrovanou adresu i když appku otevíráš přes IP.
+- Oprava bílé stránky: odkaz „Otevřít přes HTTPS“ vede na adresu, na které
+  právě jsi, ne na jméno .local, které se z jiné podsítě nebo VPN nepřeloží.
+
 2.5.9 (14. 12. 2026)
 --------------------
 - Nový vzhled: boční menu má ikony, skupiny jdou sbalit, Nastavení, Nápověda a

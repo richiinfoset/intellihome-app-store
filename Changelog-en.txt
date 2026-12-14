@@ -3,6 +3,15 @@ IamHome Agent: version history
 What each version brought, newest first. Requires umbrelOS 2.0 or newer.
 (Generated from CHANGELOG.md with node tools/changelog-txt.mjs.)
 
+2.6.0 (14 Dec 2026)
+-------------------
+- HTTPS in the Umbrel app by IP address: the app adds the Umbrel's IP
+  addresses to the certificate itself, so once the certificate is installed
+  the page switches to the encrypted address even when you open the app by IP.
+- Fixed blank page: the “Open over HTTPS” link goes to the address you are
+  already on, not to the .local name, which does not resolve from another
+  subnet or VPN.
+
 2.5.9 (14 Dec 2026)
 -------------------
 - New look: the side menu has icons, its groups collapse, and Settings, Help
