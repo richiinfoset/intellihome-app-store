@@ -3,6 +3,12 @@ IamHome Agent: historie verzí
 Co přinesla každá verze, od nejnovější. Vyžaduje umbrelOS 2.0 nebo novější.
 (Vygenerováno z CHANGELOG.md příkazem node tools/changelog-txt.mjs.)
 
+2.6.3 (15. 12. 2026)
+--------------------
+- Živé hodnoty ve Stavu serveru: dlaždice CPU, RAM, disk a teplota čtou server
+  při každém obnovení (i tlačítkem ⟳), ne až po 15min kontrole. Grafy dál
+  ukazují vzorky z kontrol.
+
 2.6.2 (14. 12. 2026)
 --------------------
 - Dlaždice Home Assistant ve Stavu serveru otevře jeho část Přehledu, ne
