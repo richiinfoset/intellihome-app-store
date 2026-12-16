@@ -3,6 +3,15 @@ IamHome Agent: historie verzí
 Co přinesla každá verze, od nejnovější. Vyžaduje umbrelOS 2.0 nebo novější.
 (Vygenerováno z CHANGELOG.md příkazem node tools/changelog-txt.mjs.)
 
+2.6.4 (16. 12. 2026)
+--------------------
+- Znalosti – token Node-RED pro IamHome: postup Nastavit heslo do Node-RED je
+  jeden souvislý návod na heslo i trvalý token (v settings.js je jen otisk).
+  Nápověda ⓘ u pole Node-RED token na něj odkazuje.
+- Nové přihlášení Node-RED: postup počítá s tím, že appka od 5.0.10-patch.1
+  přihlášení zapíná sama. Test tokenu Node-RED a Home Assistantu s mezerou to
+  řekne rovnou místo HTTP 400.
+
 2.6.3 (15. 12. 2026)
 --------------------
 - Živé hodnoty ve Stavu serveru: dlaždice CPU, RAM, disk a teplota čtou server

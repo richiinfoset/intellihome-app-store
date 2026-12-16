@@ -3,6 +3,16 @@ IamHome Agent: version history
 What each version brought, newest first. Requires umbrelOS 2.0 or newer.
 (Generated from CHANGELOG.md with node tools/changelog-txt.mjs.)
 
+2.6.4 (16 Dec 2026)
+-------------------
+- Knowledgebase – Node-RED token for IamHome: the Node-RED password guide is
+  one continuous procedure for the password and a permanent token (settings.js
+  holds only the hash). The ⓘ help next to the Node-RED token field points to
+  it.
+- New Node-RED login: the guide covers that the app enables login itself since
+  5.0.10-patch.1. Testing a Node-RED or Home Assistant token that contains a
+  space now says so instead of HTTP 400.
+
 2.6.3 (15 Dec 2026)
 -------------------
 - Live values on Server status: the CPU, RAM, disk and temperature tiles read
