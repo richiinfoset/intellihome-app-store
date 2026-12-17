@@ -3,6 +3,18 @@ IamHome Agent: version history
 What each version brought, newest first. Requires umbrelOS 2.0 or newer.
 (Generated from CHANGELOG.md with node tools/changelog-txt.mjs.)
 
+2.6.6 (17 Dec 2026)
+-------------------
+- HTTPS always: the login page opened from Umbrel (:8767) switches to the
+  encrypted port 8768 even when the certificate is not installed. An untrusted
+  certificate is flagged by a yellow bar with a download link. If you return
+  from an unreachable HTTPS within 3 minutes, it does not redirect again.
+- Stable certificate: Tailscale IP addresses reported by Umbrel are no longer
+  added to the certificate, so it does not change each time the VPN is turned
+  on or off.
+- Help: steps to trust the certificate on a Mac, including a check in
+  Terminal.
+
 2.6.5 (16 Dec 2026)
 -------------------
 - Code blocks in the Knowledgebase: commands under numbered steps are no

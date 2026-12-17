@@ -3,6 +3,16 @@ IamHome Agent: historie verzí
 Co přinesla každá verze, od nejnovější. Vyžaduje umbrelOS 2.0 nebo novější.
 (Vygenerováno z CHANGELOG.md příkazem node tools/changelog-txt.mjs.)
 
+2.6.6 (17. 12. 2026)
+--------------------
+- HTTPS vždy: přihlašovací stránka z Umbrelu (:8767) přejde na šifrovaný port
+  8768 i bez nainstalovaného certifikátu. Nedůvěryhodný certifikát ohlásí
+  žlutý pruh s odkazem na stažení. Při návratu z nedostupného HTTPS do 3 minut
+  se nepřesměrovává znovu.
+- Stabilní certifikát: IP adresy Tailscale se z Umbrelu do certifikátu
+  nedoplňují, certifikát se tak nemění při každém zapnutí a vypnutí VPN.
+- Nápověda: postup důvěry certifikátu na Macu včetně ověření v Terminálu.
+
 2.6.5 (16. 12. 2026)
 --------------------
 - Bloky kódu ve Znalostech: příkazy pod číslovanými body se už neslijí do
