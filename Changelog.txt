@@ -3,6 +3,13 @@ IamHome Agent: historie verzí
 Co přinesla každá verze, od nejnovější. Vyžaduje umbrelOS 2.0 nebo novější.
 (Vygenerováno z CHANGELOG.md příkazem node tools/changelog-txt.mjs.)
 
+2.6.7 (24. 12. 2026)
+--------------------
+- Nedostupné entity v ranním reportu: varování přijde jen v den, kdy entity
+  přestanou fungovat, a jmenuje jen ty nové. Další den je o nich jedna krátká
+  informace, potom už nic. Dřív se stejné varování opakovalo, dokud ho
+  nedorovnal průměr. První report po aktualizaci nové entity nevyhodnotí.
+
 2.6.6 (17. 12. 2026)
 --------------------
 - HTTPS vždy: přihlašovací stránka z Umbrelu (:8767) přejde na šifrovaný port
