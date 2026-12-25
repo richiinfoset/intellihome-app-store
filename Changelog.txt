@@ -3,6 +3,33 @@ IamHome Agent: historie verzí
 Co přinesla každá verze, od nejnovější. Vyžaduje umbrelOS 2.0 nebo novější.
 (Vygenerováno z CHANGELOG.md příkazem node tools/changelog-txt.mjs.)
 
+2.6.8 (25. 12. 2026)
+--------------------
+- Hesla a klíče ve flow Node-RED: agent je vidí jen jako <skryto> (v kódu,
+  adresách, hlavičkách i proměnných). Při úpravě flow appka vrátí původní
+  hodnoty; když to nejde bezpečně, zápis neodešle.
+- Čtení přes API aplikací: bez ptaní jen čtecí cesty Node-RED a Home
+  Assistantu. Vlastní adresy flow, webhooky a ostatní aplikace čte agent jen s
+  potvrzením, úlohy s AI je nečtou vůbec.
+- Ruční stažení .env: jen přes HTTPS, tokeny už nejdou sítí čitelně.
+- Zapomenuté heslo: opakovaná žádost se zapíše do logu nejvýš jednou za
+  minutu.
+- HTTPS přes VPN: přihlašovací stránka otevřená přes adresu mimo certifikát
+  (např. Tailscale) přejde na HTTPS na stejné adrese. Dřív vedla na
+  umbrel.local, který se přes VPN nepřeloží.
+- UniFi: po výpadku sítě se appka přihlásí hned při další kontrole.
+  Půlhodinová pauza platí jen po odmítnutém přihlášení.
+- Úlohy: ve formuláři jde vybrat i lokální model (Ollama) a úprava úlohy
+  nezmění model, který v nabídce není.
+- Stažený .env pro agenta v terminálu: místo interní adresy 10.21.0.1 obsahuje
+  adresu Umbrelu.
+- Node-RED: kontrola flow neblokuje úpravu záložky kvůli chybám, které v ní
+  byly už dřív.
+- Domov: nehlásí nedostupný web aplikace, která je vypnutá, plánovaně
+  restartovaná nebo se teprve spouští.
+- Angličtina a texty: doplněné překlady hlášek serveru, opravené skloňování,
+  nápověda a manuály podle současného stavu.
+
 2.6.7 (24. 12. 2026)
 --------------------
 - Nedostupné entity v ranním reportu: varování přijde jen v den, kdy entity
