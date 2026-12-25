@@ -3,6 +3,17 @@ IamHome Agent: historie verzí
 Co přinesla každá verze, od nejnovější. Vyžaduje umbrelOS 2.0 nebo novější.
 (Vygenerováno z CHANGELOG.md příkazem node tools/changelog-txt.mjs.)
 
+2.6.9 (25. 12. 2026)
+--------------------
+- Nastavení jako dlaždice: každý oddíl má dlaždici s ikonou a stavem (kam
+  chodí maily, jaký model používá agent…), barevný proužek ukáže, co je
+  nastavené a co chybí. Klik otevře jen vybraný oddíl. Původní seznam zůstal,
+  přepneš na něj vpravo nahoře a prohlížeč si volbu pamatuje.
+- Neuložené změny: při přepínání mezi dlaždicemi a seznamem zůstanou. Dlaždice
+  ukáže „neuloženo“, nebo „chyba“, když uložení neprošlo.
+- Lišta s tlačítkem Uložit: na telefonu už nepřetéká do strany a u krátkých
+  oddílů je vždy dole.
+
 2.6.8 (25. 12. 2026)
 --------------------
 - Hesla a klíče ve flow Node-RED: agent je vidí jen jako <skryto> (v kódu,
