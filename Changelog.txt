@@ -3,6 +3,13 @@ IamHome Agent: historie verzí
 Co přinesla každá verze, od nejnovější. Vyžaduje umbrelOS 2.0 nebo novější.
 (Vygenerováno z CHANGELOG.md příkazem node tools/changelog-txt.mjs.)
 
+2.7.0 (28. 12. 2026)
+--------------------
+- Nastavení jen jako dlaždice: přepínač na seznam zmizel, zůstaly dlaždice se
+  stavem. Neuložené změny při přecházení mezi nimi dál zůstávají.
+- Pod kapotou: úklid kódu a nový automatický test celé appky. Na chování se
+  nic nemění.
+
 2.6.9 (25. 12. 2026)
 --------------------
 - Nastavení jako dlaždice: každý oddíl má dlaždici s ikonou a stavem (kam

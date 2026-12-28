@@ -7,7 +7,7 @@ services:
       APP_PORT: 8766
 
   web:
-    image: ghcr.io/richiinfoset/iamhome-agent:2.6.9@sha256:31ffeae8d50e1c6c7c1c0504f1c683b62c69f46dede975ee207825f791b801a9
+    image: ghcr.io/richiinfoset/iamhome-agent:2.7.0@sha256:28861bdb0130f4d56f1876dd1e1765a4978b58ec49782875c162f927ad2acbe3
     restart: on-failure
     stop_grace_period: 30s
     user: "1000:1000"
